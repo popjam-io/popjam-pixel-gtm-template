@@ -3,5 +3,5 @@
 homepage: "https://popjam.io"
 documentation: "https://github.com/popjam-io/popjam-pixel-gtm-template#readme"
 versions:
-  - sha: f877d1029e0959d44cc9f17e2112654922db2bdc
+  - sha: 7d5fddc835a18e10f64daf919f5d9d935b90ef60
     changeNotes: "First version. Loads the POPJAM Pixel with your site key, and waits for analytics consent under Google Consent Mode."
